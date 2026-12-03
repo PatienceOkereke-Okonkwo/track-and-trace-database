@@ -1,0 +1,10 @@
+event_time,description,depot_name,note
+2024-03-29 11:27:00,Shipment booked,Glasgow Hub,
+2024-03-29 14:44:09,Collected from sender,Glasgow Hub,
+2024-03-29 18:32:58,Arrived at origin depot,Glasgow Hub,
+2024-03-30 09:48:16,In transit,,
+2024-03-31 02:19:33,Arrived at delivery depot,Glasgow Hub,
+2024-03-31 15:22:30,Out for delivery,Glasgow Hub,
+2024-03-31 20:06:03,"Delivery attempted, no one home",Glasgow Hub,
+2024-04-01 13:45:24,Out for delivery,Glasgow Hub,
+2024-04-01 16:28:50,Delivered,Glasgow Hub,

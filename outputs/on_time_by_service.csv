@@ -1,0 +1,4 @@
+service_code,delivered,on_time_pct,avg_days
+NEXT_DAY,914,85.3,1.09
+TWO_DAY,842,94.5,1.67
+STANDARD,1159,99.8,2.53
